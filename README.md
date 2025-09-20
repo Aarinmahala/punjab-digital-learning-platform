@@ -1,6 +1,57 @@
-# Nabha Digital Learning Platform
+# 🏛️ Punjab Digital Learning Platform
 
-A comprehensive digital learning platform designed specifically for rural school students in Nabha, Punjab. This platform provides offline-first mobile and web applications with multi-language support and digital literacy modules.
+> **Official Government Education Management System**  
+> *Transforming Rural Education Through Digital Innovation*
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Now-blue)](https://punjab-digital-learning-platform-d745eou28.vercel.app)
+[![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20Mobile%20%7C%20PWA-blue)](https://punjab-digital-learning-platform-d745eou28.vercel.app)
+
+## 🎯 Overview
+
+The **Punjab Digital Learning Platform** is a comprehensive, government-grade education management system designed for rural areas in Punjab, India. Built with modern web technologies and mobile-first design.
+
+## 🌐 Live Demo
+
+**URL**: https://punjab-digital-learning-platform-d745eou28.vercel.app
+
+### 🔑 Demo Credentials
+- **Admin**: admin@nabha.edu / admin123
+- **Teacher**: teacher@nabha.edu / teacher123  
+- **Student**: student@nabha.edu / student123
+
+## 🏛️ Key Features
+- ✅ **Official Punjab Government Branding**
+- ✅ **Multi-Role System** (Admin, Teacher, Student)
+- ✅ **Mobile-First Design** optimized for smartphones
+- ✅ **Progressive Web App (PWA)** with offline capabilities
+- ✅ **Regional Language Games** (English, Punjabi, Hindi)
+- ✅ **Complete Education Management** tools
+- ✅ **Secure Authentication** with role-based access
+
+## 📱 Mobile App (APK)
+Generate Android APK using: https://webtoapk.com/
+Paste our live URL to create professional government-branded mobile app.
+
+## 🚀 Quick Start
+```bash
+npm install
+npm start
+```
+
+## 🏗️ Technology Stack
+- **Frontend**: HTML5, CSS3, JavaScript
+- **Backend**: Node.js, Express.js
+- **Authentication**: JWT
+- **Deployment**: Vercel
+- **PWA**: Service Worker, Web App Manifest
+
+## 📞 Support
+- **Live Demo**: https://punjab-digital-learning-platform-d745eou28.vercel.app
+- **APK Generator**: https://webtoapk.com/
+- **Documentation**: See project files for detailed guides
+
+---
+**🏛️ Built for Punjab Education - Transforming Rural Learning Through Digital Innovation**
 
 ## 🌟 Features
 

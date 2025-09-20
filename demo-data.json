@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@nabha.edu",
+      "name": "System Administrator",
+      "role": "admin",
+      "language": "english",
+      "created": "2024-01-01"
+    },
+    {
+      "id": "2",
+      "email": "teacher@nabha.edu",
+      "name": "Gurpreet Singh",
+      "role": "teacher",
+      "language": "punjabi",
+      "school": "Government High School Nabha",
+      "subjects": ["Mathematics", "Science"],
+      "created": "2024-01-15"
+    },
+    {
+      "id": "3",
+      "email": "student@nabha.edu",
+      "name": "Simran Kaur",
+      "role": "student",
+      "language": "punjabi",
+      "grade": "8th",
+      "school": "Government High School Nabha",
+      "enrolled": "2024-02-01"
+    },
+    {
+      "id": "4",
+      "email": "ravi.kumar@nabha.edu",
+      "name": "Ravi Kumar",
+      "role": "student",
+      "language": "hindi",
+      "grade": "8th",
+      "school": "Government High School Nabha",
+      "enrolled": "2024-02-01"
+    },
+    {
+      "id": "5",
+      "email": "priya.singh@nabha.edu",
+      "name": "Priya Singh",
+      "role": "student",
+      "language": "english",
+      "grade": "8th",
+      "school": "Government High School Nabha",
+      "enrolled": "2024-02-01"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": {
+        "english": "Mathematics Grade 8",
+        "hindi": "गणित कक्षा 8",
+        "punjabi": "ਗਣਿਤ ਕਲਾਸ 8"
+      },
+      "description": {
+        "english": "Comprehensive mathematics curriculum covering algebra, geometry, and problem-solving for 8th grade students",
+        "hindi": "कक्षा 8 के छात्रों के लिए बीजगणित, ज्यामिति और समस्या समाधान को कवर करने वाला व्यापक गणित पाठ्यक्रम",
+        "punjabi": "ਕਲਾਸ 8 ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਬੀਜਗਣਿਤ, ਜਿਆਮਿਤੀ ਅਤੇ ਸਮੱਸਿਆ ਹੱਲ ਨੂੰ ਕਵਰ ਕਰਨ ਵਾਲਾ ਵਿਆਪਕ ਗਣਿਤ ਪਾਠਕ੍ਰਮ"
+      },
+      "subject": "mathematics",
+      "grade": "8th",
+      "lessons": ["1", "2", "3", "4", "5"],
+      "duration": "3 months",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "2",
+      "title": {
+        "english": "Science Grade 8",
+        "hindi": "विज्ञान कक्षा 8",
+        "punjabi": "ਵਿਗਿਆਨ ਕਲਾਸ 8"
+      },
+      "description": {
+        "english": "Explore physics, chemistry, and biology through interactive experiments and real-world applications",
+        "hindi": "इंटरैक्टिव प्रयोगों और वास्तविक दुनिया के अनुप्रयोगों के माध्यम से भौतिकी, रसायन विज्ञान और जीव विज्ञान का अन्वेषण करें",
+        "punjabi": "ਇੰਟਰਐਕਟਿਵ ਪ੍ਰਯੋਗਾਂ ਅਤੇ ਅਸਲ-ਦੁਨੀਆ ਦੇ ਐਪਲੀਕੇਸ਼ਨਾਂ ਰਾਹੀਂ ਭੌਤਿਕ ਵਿਗਿਆਨ, ਰਸਾਇਣ ਵਿਗਿਆਨ ਅਤੇ ਜੀਵ ਵਿਗਿਆਨ ਦੀ ਖੋਜ ਕਰੋ"
+      },
+      "subject": "science",
+      "grade": "8th",
+      "lessons": ["6", "7", "8", "9", "10"],
+      "duration": "3 months",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "3",
+      "title": {
+        "english": "Digital Literacy Fundamentals",
+        "hindi": "डिजिटल साक्षरता की बुनियादी बातें",
+        "punjabi": "ਡਿਜੀਟਲ ਸਾਖਰਤਾ ਬੁਨਿਆਦੀ ਗੱਲਾਂ"
+      },
+      "description": {
+        "english": "Essential computer skills, internet safety, and digital communication for the modern world",
+        "hindi": "आधुनिक दुनिया के लिए आवश्यक कंप्यूटर कौशल, इंटरनेट सुरक्षा और डिजिटल संचार",
+        "punjabi": "ਆਧੁਨਿਕ ਦੁਨੀਆ ਲਈ ਜ਼ਰੂਰੀ ਕੰਪਿਊਟਰ ਹੁਨਰ, ਇੰਟਰਨੈੱਟ ਸੁਰੱਖਿਆ ਅਤੇ ਡਿਜੀਟਲ ਸੰਚਾਰ"
+      },
+      "subject": "digital-literacy",
+      "grade": "all",
+      "lessons": ["11", "12", "13", "14", "15"],
+      "duration": "2 months",
+      "difficulty": "beginner"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "1",
+      "courseId": "1",
+      "title": {
+        "english": "Introduction to Algebra",
+        "hindi": "बीजगणित का परिचय",
+        "punjabi": "ਬੀਜਗਣਿਤ ਦਾ ਪਰਿਚਯ"
+      },
+      "content": {
+        "english": "Learn the fundamentals of algebraic expressions, variables, and basic operations",
+        "hindi": "बीजगणितीय व्यंजकों, चरों और बुनियादी संक्रियाओं की बुनियादी बातें सीखें",
+        "punjabi": "ਬੀਜਗਣਿਤੀ ਸਮੀਕਰਣਾਂ, ਵੇਰੀਏਬਲਾਂ ਅਤੇ ਬੁਨਿਆਦੀ ਓਪਰੇਸ਼ਨਾਂ ਦੀਆਂ ਬੁਨਿਆਦੀ ਗੱਲਾਂ ਸਿੱਖੋ"
+      },
+      "type": "video",
+      "duration": 15,
+      "offline": true,
+      "order": 1
+    },
+    {
+      "id": "2",
+      "courseId": "1",
+      "title": {
+        "english": "Solving Linear Equations",
+        "hindi": "रैखिक समीकरण हल करना",
+        "punjabi": "ਰੇਖਿਕ ਸਮੀਕਰਣ ਹੱਲ ਕਰਨਾ"
+      },
+      "content": {
+        "english": "Step-by-step methods for solving linear equations with one variable",
+        "hindi": "एक चर के साथ रैखिक समीकरणों को हल करने के लिए चरणबद्ध तरीके",
+        "punjabi": "ਇੱਕ ਵੇਰੀਏਬਲ ਨਾਲ ਰੇਖਿਕ ਸਮੀਕਰਣਾਂ ਨੂੰ ਹੱਲ ਕਰਨ ਲਈ ਕਦਮ-ਦਰ-ਕਦਮ ਤਰੀਕੇ"
+      },
+      "type": "interactive",
+      "duration": 20,
+      "offline": true,
+      "order": 2
+    },
+    {
+      "id": "3",
+      "courseId": "1",
+      "title": {
+        "english": "Algebra Practice Quiz",
+        "hindi": "बीजगणित अभ्यास प्रश्नोत्तरी",
+        "punjabi": "ਬੀਜਗਣਿਤ ਅਭਿਆਸ ਪ੍ਰਸ਼ਨੋਤਰੀ"
+      },
+      "content": {
+        "english": "Test your understanding of algebraic concepts with practice problems",
+        "hindi": "अभ्यास समस्याओं के साथ बीजगणितीय अवधारणाओं की अपनी समझ का परीक्षण करें",
+        "punjabi": "ਅਭਿਆਸ ਸਮੱਸਿਆਵਾਂ ਨਾਲ ਬੀਜਗਣਿਤੀ ਸੰਕਲਪਾਂ ਦੀ ਆਪਣੀ ਸਮਝ ਦਾ ਟੈਸਟ ਕਰੋ"
+      },
+      "type": "quiz",
+      "duration": 10,
+      "offline": true,
+      "order": 3
+    },
+    {
+      "id": "11",
+      "courseId": "3",
+      "title": {
+        "english": "Basic Computer Skills",
+        "hindi": "बुनियादी कंप्यूटर कौशल",
+        "punjabi": "ਬੁਨਿਆਦੀ ਕੰਪਿਊਟਰ ਹੁਨਰ"
+      },
+      "content": {
+        "english": "Introduction to computers, keyboard, mouse, and basic operations",
+        "hindi": "कंप्यूटर, कीबोर्ड, माउस और बुनियादी संचालन का परिचय",
+        "punjabi": "ਕੰਪਿਊਟਰ, ਕੀਬੋਰਡ, ਮਾਊਸ ਅਤੇ ਬੁਨਿਆਦੀ ਓਪਰੇਸ਼ਨਾਂ ਦਾ ਪਰਿਚਯ"
+      },
+      "type": "interactive",
+      "duration": 25,
+      "offline": true,
+      "order": 1
+    },
+    {
+      "id": "12",
+      "courseId": "3",
+      "title": {
+        "english": "Internet Safety",
+        "hindi": "इंटरनेट सुरक्षा",
+        "punjabi": "ਇੰਟਰਨੈੱਟ ਸੁਰੱਖਿਆ"
+      },
+      "content": {
+        "english": "Stay safe online: password security, avoiding scams, and protecting personal information",
+        "hindi": "ऑनलाइन सुरक्षित रहें: पासवर्ड सुरक्षा, घोटालों से बचना और व्यक्तिगत जानकारी की सुरक्षा",
+        "punjabi": "ਆਨਲਾਈਨ ਸੁਰੱਖਿਤ ਰਹੋ: ਪਾਸਵਰਡ ਸੁਰੱਖਿਆ, ਘੁੱਟਾਲੇ ਤੋਂ ਬਚਣਾ ਅਤੇ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਦੀ ਸੁਰੱਖਿਆ"
+      },
+      "type": "video",
+      "duration": 18,
+      "offline": true,
+      "order": 2
+    }
+  ],
+  "progress": [
+    {
+      "id": "1",
+      "userId": "3",
+      "lessonId": "1",
+      "completed": true,
+      "score": 92,
+      "timeSpent": 18,
+      "completedAt": "2024-03-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "userId": "3",
+      "lessonId": "2",
+      "completed": false,
+      "score": 0,
+      "timeSpent": 12,
+      "lastAccessed": "2024-03-16T14:20:00Z"
+    },
+    {
+      "id": "3",
+      "userId": "4",
+      "lessonId": "1",
+      "completed": true,
+      "score": 78,
+      "timeSpent": 22,
+      "completedAt": "2024-03-15T16:45:00Z"
+    }
+  ],
+  "analytics": {
+    "totalUsers": 1247,
+    "activeUsers": 847,
+    "totalCourses": 24,
+    "totalLessons": 156,
+    "completionRate": 87,
+    "averageScore": 84.5,
+    "languageDistribution": {
+      "punjabi": 65,
+      "hindi": 25,
+      "english": 10
+    },
+    "deviceStats": {
+      "mobile": 78,
+      "tablet": 15,
+      "desktop": 7
+    },
+    "connectionStats": {
+      "offline": 45,
+      "online": 55
+    }
+  },
+  "schools": [
+    {
+      "id": "1",
+      "name": "Government High School Nabha",
+      "students": 287,
+      "teachers": 18,
+      "completionRate": 94,
+      "location": "Nabha, Punjab"
+    },
+    {
+      "id": "2",
+      "name": "Primary School Bhadson",
+      "students": 156,
+      "teachers": 12,
+      "completionRate": 89,
+      "location": "Bhadson, Punjab"
+    },
+    {
+      "id": "3",
+      "name": "Rural School Dhanaula",
+      "students": 98,
+      "teachers": 8,
+      "completionRate": 82,
+      "location": "Dhanaula, Punjab"
+    }
+  ]
+}

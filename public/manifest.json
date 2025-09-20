@@ -1,0 +1,66 @@
+{
+  "name": "Punjab Digital Learning Platform",
+  "short_name": "Punjab Learning",
+  "description": "Official Punjab Government Digital Learning Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e40af",
+  "theme_color": "#1e40af",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Ccircle cx='256' cy='256' r='240' fill='%231e40af'/%3E%3Ccircle cx='256' cy='256' r='200' fill='none' stroke='%23d97706' stroke-width='8'/%3E%3Cpath fill='white' d='M256 140c-30 0-55 25-55 55v20h20v-20c0-19 16-35 35-35s35 16 35 35v20h20v-20c0-30-25-55-55-55z'/%3E%3Crect x='206' y='215' width='100' height='120' rx='10' fill='white'/%3E%3Cpath fill='%231e40af' d='M256 250c-8 0-15 7-15 15s7 15 15 15 15-7 15-15-7-15-15-15z'/%3E%3Ctext x='256' y='390' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EPUNJAB%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Ccircle cx='256' cy='256' r='240' fill='%231e40af'/%3E%3Ccircle cx='256' cy='256' r='200' fill='none' stroke='%23d97706' stroke-width='8'/%3E%3Cpath fill='white' d='M256 140c-30 0-55 25-55 55v20h20v-20c0-19 16-35 35-35s35 16 35 35v20h20v-20c0-30-25-55-55-55z'/%3E%3Crect x='206' y='215' width='100' height='120' rx='10' fill='white'/%3E%3Cpath fill='%231e40af' d='M256 250c-8 0-15 7-15 15s7 15 15 15 15-7 15-15-7-15-15-15z'/%3E%3Ctext x='256' y='390' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EPUNJAB%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["education", "productivity", "government"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "shortcuts": [
+    {
+      "name": "Admin Login",
+      "short_name": "Admin",
+      "description": "Access admin dashboard",
+      "url": "/?role=admin",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23dc2626' d='M12 2L15.09 8.26L22 9L17 14L18.18 21L12 17.77L5.82 21L7 14L2 9L8.91 8.26L12 2Z'/%3E%3C/svg%3E",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Teacher Portal",
+      "short_name": "Teacher",
+      "description": "Access teacher dashboard",
+      "url": "/?role=teacher",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2316a34a' d='M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z'/%3E%3C/svg%3E",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Student Games",
+      "short_name": "Games",
+      "description": "Access learning games",
+      "url": "/?section=games",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231e40af' d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z'/%3E%3C/svg%3E",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

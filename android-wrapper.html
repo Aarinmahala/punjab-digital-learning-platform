@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#1e40af">
+    <meta name="background-color" content="#1e40af">
+    
+    <title>Punjab Digital Learning Platform</title>
+    
+    <!-- Punjab Government Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Ccircle cx='256' cy='256' r='240' fill='%231e40af'/%3E%3Ccircle cx='256' cy='256' r='200' fill='none' stroke='%23d97706' stroke-width='8'/%3E%3Cpath fill='white' d='M256 140c-30 0-55 25-55 55v20h20v-20c0-19 16-35 35-35s35 16 35 35v20h20v-20c0-30-25-55-55-55z'/%3E%3Crect x='206' y='215' width='100' height='120' rx='10' fill='white'/%3E%3Cpath fill='%231e40af' d='M256 250c-8 0-15 7-15 15s7 15 15 15 15-7 15-15-7-15-15-15z'/%3E%3Ctext x='256' y='390' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EPUNJAB%3C/text%3E%3C/svg%3E">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1e40af, #1e3a8a);
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        .loading-screen {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #1e40af, #1e3a8a);
+            color: white;
+            text-align: center;
+        }
+        
+        .govt-logo {
+            width: 120px;
+            height: 120px;
+            margin-bottom: 2rem;
+            animation: pulse 2s infinite;
+        }
+        
+        .govt-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .govt-subtitle {
+            font-size: 1rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        .loading-spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(255,255,255,0.3);
+            border-top: 4px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        .loading-text {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .webapp-container {
+            width: 100%;
+            height: 100vh;
+            border: none;
+            display: none;
+        }
+        
+        .error-screen {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #1e40af, #1e3a8a);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .error-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        .retry-btn {
+            background: #d97706;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+        
+        .retry-btn:hover {
+            background: #b45309;
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="govt-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="120" height="120">
+                <circle cx="256" cy="256" r="240" fill="white"/>
+                <circle cx="256" cy="256" r="200" fill="none" stroke="#d97706" stroke-width="8"/>
+                <path fill="#1e40af" d="M256 140c-30 0-55 25-55 55v20h20v-20c0-19 16-35 35-35s35 16 35 35v20h20v-20c0-30-25-55-55-55z"/>
+                <rect x="206" y="215" width="100" height="120" rx="10" fill="#1e40af"/>
+                <path fill="white" d="M256 250c-8 0-15 7-15 15s7 15 15 15 15-7 15-15-7-15-15-15z"/>
+                <text x="256" y="390" text-anchor="middle" fill="#1e40af" font-size="24" font-weight="bold">PUNJAB</text>
+            </svg>
+        </div>
+        <div class="govt-title">Punjab Digital Learning Platform</div>
+        <div class="govt-subtitle">Government of Punjab | Education Department</div>
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Loading your learning platform...</div>
+    </div>
+    
+    <!-- Error Screen -->
+    <div id="errorScreen" class="error-screen">
+        <div class="error-icon">⚠️</div>
+        <h2>Connection Error</h2>
+        <p>Unable to load the learning platform. Please check your internet connection.</p>
+        <button class="retry-btn" onclick="retryConnection()">Retry Connection</button>
+    </div>
+    
+    <!-- Web App Container -->
+    <iframe id="webappFrame" 
+            class="webapp-container" 
+            src="https://punjab-digital-learning-platform-d745eou28.vercel.app"
+            title="Punjab Digital Learning Platform">
+    </iframe>
+    
+    <script>
+        // App configuration
+        const APP_CONFIG = {
+            webAppUrl: 'https://punjab-digital-learning-platform-d745eou28.vercel.app',
+            loadingDelay: 3000, // 3 seconds
+            retryAttempts: 3,
+            retryDelay: 2000
+        };
+        
+        let currentRetryAttempt = 0;
+        
+        // DOM elements
+        const loadingScreen = document.getElementById('loadingScreen');
+        const errorScreen = document.getElementById('errorScreen');
+        const webappFrame = document.getElementById('webappFrame');
+        
+        // Initialize app
+        function initializeApp() {
+            console.log('Punjab Digital Learning Platform - Android App Starting...');
+            
+            // Show loading screen for minimum time
+            setTimeout(() => {
+                loadWebApp();
+            }, APP_CONFIG.loadingDelay);
+        }
+        
+        // Load the web application
+        function loadWebApp() {
+            webappFrame.onload = function() {
+                console.log('Web app loaded successfully');
+                showWebApp();
+            };
+            
+            webappFrame.onerror = function() {
+                console.error('Failed to load web app');
+                showError();
+            };
+            
+            // Set iframe source (already set in HTML, but ensure it's correct)
+            webappFrame.src = APP_CONFIG.webAppUrl;
+            
+            // Timeout fallback
+            setTimeout(() => {
+                if (webappFrame.style.display === 'none') {
+                    // If still loading after timeout, show the app anyway
+                    showWebApp();
+                }
+            }, 10000); // 10 second timeout
+        }
+        
+        // Show web application
+        function showWebApp() {
+            loadingScreen.style.display = 'none';
+            errorScreen.style.display = 'none';
+            webappFrame.style.display = 'block';
+            
+            // Reset retry attempts
+            currentRetryAttempt = 0;
+        }
+        
+        // Show error screen
+        function showError() {
+            loadingScreen.style.display = 'none';
+            webappFrame.style.display = 'none';
+            errorScreen.style.display = 'flex';
+        }
+        
+        // Retry connection
+        function retryConnection() {
+            if (currentRetryAttempt < APP_CONFIG.retryAttempts) {
+                currentRetryAttempt++;
+                console.log(`Retry attempt ${currentRetryAttempt}/${APP_CONFIG.retryAttempts}`);
+                
+                // Show loading screen
+                errorScreen.style.display = 'none';
+                loadingScreen.style.display = 'flex';
+                
+                // Retry after delay
+                setTimeout(() => {
+                    loadWebApp();
+                }, APP_CONFIG.retryDelay);
+            } else {
+                alert('Maximum retry attempts reached. Please check your internet connection and try again later.');
+            }
+        }
+        
+        // Handle back button for Android
+        function handleBackButton() {
+            // Try to go back in the iframe first
+            try {
+                if (webappFrame.contentWindow.history.length > 1) {
+                    webappFrame.contentWindow.history.back();
+                    return false;
+                }
+            } catch (e) {
+                // Cross-origin restriction, can't access iframe history
+            }
+            
+            // If can't go back in iframe, exit app
+            if (navigator.app && navigator.app.exitApp) {
+                navigator.app.exitApp();
+            } else {
+                // Fallback for web browsers
+                window.close();
+            }
+            return false;
+        }
+        
+        // Network status monitoring
+        function monitorNetworkStatus() {
+            window.addEventListener('online', function() {
+                console.log('Network connection restored');
+                if (errorScreen.style.display === 'flex') {
+                    retryConnection();
+                }
+            });
+            
+            window.addEventListener('offline', function() {
+                console.log('Network connection lost');
+                // The app should still work offline due to service worker
+            });
+        }
+        
+        // Prevent zoom and improve mobile experience
+        function preventZoom() {
+            document.addEventListener('touchmove', function(event) {
+                if (event.scale !== 1) {
+                    event.preventDefault();
+                }
+            }, { passive: false });
+            
+            document.addEventListener('gesturestart', function(event) {
+                event.preventDefault();
+            });
+        }
+        
+        // Initialize when DOM is ready
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeApp();
+            monitorNetworkStatus();
+            preventZoom();
+            
+            // Handle Android back button
+            document.addEventListener('backbutton', handleBackButton, false);
+        });
+        
+        // Handle window load as fallback
+        window.addEventListener('load', function() {
+            if (loadingScreen.style.display !== 'none') {
+                setTimeout(showWebApp, 1000);
+            }
+        });
+        
+        // Service Worker registration for offline support
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(function(registration) {
+                        console.log('ServiceWorker registration successful');
+                    })
+                    .catch(function(err) {
+                        console.log('ServiceWorker registration failed: ', err);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>

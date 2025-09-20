@@ -1,0 +1,673 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@nabha.edu",
+      "name": "System Administrator",
+      "role": "admin",
+      "language": "english",
+      "created": "2024-01-01"
+    },
+    {
+      "id": "2",
+      "email": "teacher@nabha.edu",
+      "name": "Gurpreet Singh",
+      "role": "teacher",
+      "language": "punjabi",
+      "school": "Government High School Nabha",
+      "subjects": ["Mathematics", "Science"],
+      "created": "2024-01-15"
+    },
+    {
+      "id": "3",
+      "email": "student@nabha.edu",
+      "name": "Simran Kaur",
+      "role": "student",
+      "language": "punjabi",
+      "grade": "8th",
+      "school": "Government High School Nabha",
+      "enrolled": "2024-02-01"
+    },
+    {
+      "id": "4",
+      "email": "ravi.kumar@nabha.edu",
+      "name": "Ravi Kumar",
+      "role": "student",
+      "language": "hindi",
+      "grade": "8th",
+      "school": "Government High School Nabha",
+      "enrolled": "2024-02-01"
+    },
+    {
+      "id": "5",
+      "email": "priya.singh@nabha.edu",
+      "name": "Priya Singh",
+      "role": "student",
+      "language": "english",
+      "grade": "8th",
+      "school": "Government High School Nabha",
+      "enrolled": "2024-02-01"
+    },
+    {
+      "id": "6",
+      "email": "teacher2@nabha.edu",
+      "name": "Rajesh Sharma",
+      "role": "teacher",
+      "language": "hindi",
+      "school": "Primary School Bhadson",
+      "subjects": ["English", "Social Studies"],
+      "created": "2024-02-01"
+    },
+    {
+      "id": "7",
+      "email": "arjun.patel@nabha.edu",
+      "name": "Arjun Patel",
+      "role": "student",
+      "language": "english",
+      "grade": "9th",
+      "school": "Government High School Nabha",
+      "enrolled": "2024-02-15"
+    },
+    {
+      "id": "8",
+      "email": "manpreet.kaur@nabha.edu",
+      "name": "Manpreet Kaur",
+      "role": "student",
+      "language": "punjabi",
+      "grade": "7th",
+      "school": "Rural School Dhanaula",
+      "enrolled": "2024-02-20"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "title": {
+        "english": "Mathematics Grade 8",
+        "hindi": "गणित कक्षा 8",
+        "punjabi": "ਗਣਿਤ ਕਲਾਸ 8"
+      },
+      "description": {
+        "english": "Comprehensive mathematics curriculum covering algebra, geometry, and problem-solving for 8th grade students",
+        "hindi": "कक्षा 8 के छात्रों के लिए बीजगणित, ज्यामिति और समस्या समाधान को कवर करने वाला व्यापक गणित पाठ्यक्रम",
+        "punjabi": "ਕਲਾਸ 8 ਦੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਬੀਜਗਣਿਤ, ਜਿਆਮਿਤੀ ਅਤੇ ਸਮੱਸਿਆ ਹੱਲ ਨੂੰ ਕਵਰ ਕਰਨ ਵਾਲਾ ਵਿਆਪਕ ਗਣਿਤ ਪਾਠਕ੍ਰਮ"
+      },
+      "subject": "mathematics",
+      "grade": "8th",
+      "lessons": ["1", "2", "3", "4", "5", "6", "7"],
+      "duration": "3 months",
+      "difficulty": "intermediate",
+      "downloadSize": "250MB",
+      "offlineAvailable": true
+    },
+    {
+      "id": "2",
+      "title": {
+        "english": "Science Grade 8",
+        "hindi": "विज्ञान कक्षा 8",
+        "punjabi": "ਵਿਗਿਆਨ ਕਲਾਸ 8"
+      },
+      "description": {
+        "english": "Explore physics, chemistry, and biology through interactive experiments and real-world applications",
+        "hindi": "इंटरैक्टिव प्रयोगों और वास्तविक दुनिया के अनुप्रयोगों के माध्यम से भौतिकी, रसायन विज्ञान और जीव विज्ञान का अन्वेषण करें",
+        "punjabi": "ਇੰਟਰਐਕਟਿਵ ਪ੍ਰਯੋਗਾਂ ਅਤੇ ਅਸਲ-ਦੁਨੀਆ ਦੇ ਐਪਲੀਕੇਸ਼ਨਾਂ ਰਾਹੀਂ ਭੌਤਿਕ ਵਿਗਿਆਨ, ਰਸਾਇਣ ਵਿਗਿਆਨ ਅਤੇ ਜੀਵ ਵਿਗਿਆਨ ਦੀ ਖੋਜ ਕਰੋ"
+      },
+      "subject": "science",
+      "grade": "8th",
+      "lessons": ["8", "9", "10", "11", "12", "13"],
+      "duration": "3 months",
+      "difficulty": "intermediate",
+      "downloadSize": "180MB",
+      "offlineAvailable": true
+    },
+    {
+      "id": "3",
+      "title": {
+        "english": "Digital Literacy Fundamentals",
+        "hindi": "डिजिटल साक्षरता की बुनियादी बातें",
+        "punjabi": "ਡਿਜੀਟਲ ਸਾਖਰਤਾ ਬੁਨਿਆਦੀ ਗੱਲਾਂ"
+      },
+      "description": {
+        "english": "Essential computer skills, internet safety, and digital communication for the modern world",
+        "hindi": "आधुनिक दुनिया के लिए आवश्यक कंप्यूटर कौशल, इंटरनेट सुरक्षा और डिजिटल संचार",
+        "punjabi": "ਆਧੁਨਿਕ ਦੁਨੀਆ ਲਈ ਜ਼ਰੂਰੀ ਕੰਪਿਊਟਰ ਹੁਨਰ, ਇੰਟਰਨੈੱਟ ਸੁਰੱਖਿਆ ਅਤੇ ਡਿਜੀਟਲ ਸੰਚਾਰ"
+      },
+      "subject": "digital-literacy",
+      "grade": "all",
+      "lessons": ["14", "15", "16", "17", "18"],
+      "duration": "2 months",
+      "difficulty": "beginner",
+      "downloadSize": "120MB",
+      "offlineAvailable": true
+    },
+    {
+      "id": "4",
+      "title": {
+        "english": "English Communication",
+        "hindi": "अंग्रेजी संचार",
+        "punjabi": "ਅੰਗ੍ਰੇਜ਼ੀ ਸੰਚਾਰ"
+      },
+      "description": {
+        "english": "Master English language skills including speaking, reading, writing, and grammar",
+        "hindi": "बोलना, पढ़ना, लिखना और व्याकरण सहित अंग्रेजी भाषा कौशल में महारत हासिल करें",
+        "punjabi": "ਬੋਲਣਾ, ਪੜ੍ਹਨਾ, ਲਿਖਣਾ ਅਤੇ ਵਿਆਕਰਣ ਸਮੇਤ ਅੰਗ੍ਰੇਜ਼ੀ ਭਾਸ਼ਾ ਦੇ ਹੁਨਰਾਂ ਵਿੱਚ ਮਾਹਰ ਬਣੋ"
+      },
+      "subject": "english",
+      "grade": "8th",
+      "lessons": ["19", "20", "21", "22"],
+      "duration": "4 months",
+      "difficulty": "intermediate",
+      "downloadSize": "200MB",
+      "offlineAvailable": true
+    },
+    {
+      "id": "5",
+      "title": {
+        "english": "Regional Language Games",
+        "hindi": "क्षेत्रीय भाषा खेल",
+        "punjabi": "ਖੇਤਰੀ ਭਾਸ਼ਾ ਖੇਡਾਂ"
+      },
+      "description": {
+        "english": "Fun educational games in Punjabi and Hindi to learn while playing",
+        "hindi": "खेलते समय सीखने के लिए पंजाबी और हिंदी में मजेदार शैक्षिक खेल",
+        "punjabi": "ਖੇਡਦੇ ਸਮੇਂ ਸਿੱਖਣ ਲਈ ਪੰਜਾਬੀ ਅਤੇ ਹਿੰਦੀ ਵਿੱਚ ਮਜ਼ੇਦਾਰ ਸਿੱਖਿਆ ਖੇਡਾਂ"
+      },
+      "subject": "games",
+      "grade": "all",
+      "lessons": ["23", "24", "25", "26", "27", "28"],
+      "duration": "Ongoing",
+      "difficulty": "all-levels",
+      "downloadSize": "300MB",
+      "offlineAvailable": true
+    }
+  ],
+  "lessons": [
+    {
+      "id": "1",
+      "courseId": "1",
+      "title": {
+        "english": "Introduction to Algebra",
+        "hindi": "बीजगणित का परिचय",
+        "punjabi": "ਬੀਜਗਣਿਤ ਦਾ ਪਰਿਚਯ"
+      },
+      "content": {
+        "english": "Learn the fundamentals of algebraic expressions, variables, and basic operations",
+        "hindi": "बीजगणितीय व्यंजकों, चरों और बुनियादी संक्रियाओं की बुनियादी बातें सीखें",
+        "punjabi": "ਬੀਜਗਣਿਤੀ ਸਮੀਕਰਣਾਂ, ਵੇਰੀਏਬਲਾਂ ਅਤੇ ਬੁਨਿਆਦੀ ਓਪਰੇਸ਼ਨਾਂ ਦੀਆਂ ਬੁਨਿਆਦੀ ਗੱਲਾਂ ਸਿੱਖੋ"
+      },
+      "type": "video",
+      "duration": 15,
+      "offline": true,
+      "order": 1,
+      "downloadSize": "45MB"
+    },
+    {
+      "id": "2",
+      "courseId": "1",
+      "title": {
+        "english": "Solving Linear Equations",
+        "hindi": "रैखिक समीकरण हल करना",
+        "punjabi": "ਰੇਖਿਕ ਸਮੀਕਰਣ ਹੱਲ ਕਰਨਾ"
+      },
+      "content": {
+        "english": "Step-by-step methods for solving linear equations with one variable",
+        "hindi": "एक चर के साथ रैखिक समीकरणों को हल करने के लिए चरणबद्ध तरीके",
+        "punjabi": "ਇੱਕ ਵੇਰੀਏਬਲ ਨਾਲ ਰੇਖਿਕ ਸਮੀਕਰਣਾਂ ਨੂੰ ਹੱਲ ਕਰਨ ਲਈ ਕਦਮ-ਦਰ-ਕਦਮ ਤਰੀਕੇ"
+      },
+      "type": "interactive",
+      "duration": 20,
+      "offline": true,
+      "order": 2,
+      "downloadSize": "35MB"
+    },
+    {
+      "id": "23",
+      "courseId": "5",
+      "title": {
+        "english": "Punjabi Word Matching Game",
+        "hindi": "पंजाबी शब्द मिलान खेल",
+        "punjabi": "ਪੰਜਾਬੀ ਸ਼ਬਦ ਮੇਲ ਖੇਡ"
+      },
+      "content": {
+        "english": "Match Punjabi words with their English meanings in this fun interactive game",
+        "hindi": "इस मजेदार इंटरैक्टिव गेम में पंजाबी शब्दों को उनके अंग्रेजी अर्थों के साथ मिलाएं",
+        "punjabi": "ਇਸ ਮਜ਼ੇਦਾਰ ਇੰਟਰਐਕਟਿਵ ਗੇਮ ਵਿੱਚ ਪੰਜਾਬੀ ਸ਼ਬਦਾਂ ਨੂੰ ਉਹਨਾਂ ਦੇ ਅੰਗ੍ਰੇਜ਼ੀ ਅਰਥਾਂ ਨਾਲ ਮਿਲਾਓ"
+      },
+      "type": "game",
+      "duration": 15,
+      "offline": true,
+      "order": 1,
+      "downloadSize": "25MB",
+      "gameType": "word-matching"
+    },
+    {
+      "id": "24",
+      "courseId": "5",
+      "title": {
+        "english": "Hindi Number Learning Game",
+        "hindi": "हिंदी संख्या सीखने का खेल",
+        "punjabi": "ਹਿੰਦੀ ਨੰਬਰ ਸਿੱਖਣ ਦੀ ਖੇਡ"
+      },
+      "content": {
+        "english": "Learn Hindi numbers from 1 to 100 through interactive games and activities",
+        "hindi": "इंटरैक्टिव गेम और गतिविधियों के माध्यम से 1 से 100 तक हिंदी संख्याएं सीखें",
+        "punjabi": "ਇੰਟਰਐਕਟਿਵ ਗੇਮਾਂ ਅਤੇ ਗਤੀਵਿਧੀਆਂ ਰਾਹੀਂ 1 ਤੋਂ 100 ਤੱਕ ਹਿੰਦੀ ਨੰਬਰ ਸਿੱਖੋ"
+      },
+      "type": "game",
+      "duration": 20,
+      "offline": true,
+      "order": 2,
+      "downloadSize": "30MB",
+      "gameType": "number-learning"
+    },
+    {
+      "id": "25",
+      "courseId": "5",
+      "title": {
+        "english": "Punjabi Alphabet Adventure",
+        "hindi": "पंजाबी वर्णमाला साहसिक",
+        "punjabi": "ਪੰਜਾਬੀ ਵਰਣਮਾਲਾ ਸਾਹਸ"
+      },
+      "content": {
+        "english": "Explore the Punjabi alphabet through fun adventures and interactive stories",
+        "hindi": "मजेदार रोमांच और इंटरैक्टिव कहानियों के माध्यम से पंजाबी वर्णमाला का अन्वेषण करें",
+        "punjabi": "ਮਜ਼ੇਦਾਰ ਸਾਹਸ ਅਤੇ ਇੰਟਰਐਕਟਿਵ ਕਹਾਣੀਆਂ ਰਾਹੀਂ ਪੰਜਾਬੀ ਵਰਣਮਾਲਾ ਦੀ ਖੋਜ ਕਰੋ"
+      },
+      "type": "game",
+      "duration": 25,
+      "offline": true,
+      "order": 3,
+      "downloadSize": "40MB",
+      "gameType": "alphabet-adventure"
+    },
+    {
+      "id": "26",
+      "courseId": "5",
+      "title": {
+        "english": "Math Quiz Challenge",
+        "hindi": "गणित प्रश्नोत्तरी चुनौती",
+        "punjabi": "ਗਣਿਤ ਪ੍ਰਸ਼ਨੋਤਰੀ ਚੁਣੌਤੀ"
+      },
+      "content": {
+        "english": "Challenge yourself with math problems in your preferred language",
+        "hindi": "अपनी पसंदीदा भाषा में गणित की समस्याओं के साथ खुद को चुनौती दें",
+        "punjabi": "ਆਪਣੀ ਪਸੰਦੀਦਾ ਭਾਸ਼ਾ ਵਿੱਚ ਗਣਿਤ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ ਨਾਲ ਆਪਣੇ ਆਪ ਨੂੰ ਚੁਣੌਤੀ ਦਿਓ"
+      },
+      "type": "game",
+      "duration": 18,
+      "offline": true,
+      "order": 4,
+      "downloadSize": "20MB",
+      "gameType": "quiz-challenge"
+    },
+    {
+      "id": "27",
+      "courseId": "5",
+      "title": {
+        "english": "Cultural Heritage Game",
+        "hindi": "सांस्कृतिक विरासत खेल",
+        "punjabi": "ਸੱਭਿਆਚਾਰਕ ਵਿਰਾਸਤ ਖੇਡ"
+      },
+      "content": {
+        "english": "Learn about Punjab's rich cultural heritage through interactive games",
+        "hindi": "इंटरैक्टिव गेम के माध्यम से पंजाब की समृद्ध सांस्कृतिक विरासत के बारे में जानें",
+        "punjabi": "ਇੰਟਰਐਕਟਿਵ ਗੇਮਾਂ ਰਾਹੀਂ ਪੰਜਾਬ ਦੀ ਅਮੀਰ ਸੱਭਿਆਚਾਰਕ ਵਿਰਾਸਤ ਬਾਰੇ ਜਾਣੋ"
+      },
+      "type": "game",
+      "duration": 30,
+      "offline": true,
+      "order": 5,
+      "downloadSize": "50MB",
+      "gameType": "cultural-heritage"
+    },
+    {
+      "id": "28",
+      "courseId": "5",
+      "title": {
+        "english": "Science Experiment Simulator",
+        "hindi": "विज्ञान प्रयोग सिमुलेटर",
+        "punjabi": "ਵਿਗਿਆਨ ਪ੍ਰਯੋਗ ਸਿਮੂਲੇਟਰ"
+      },
+      "content": {
+        "english": "Conduct virtual science experiments safely in your preferred language",
+        "hindi": "अपनी पसंदीदा भाषा में सुरक्षित रूप से आभासी विज्ञान प्रयोग करें",
+        "punjabi": "ਆਪਣੀ ਪਸੰਦੀਦਾ ਭਾਸ਼ਾ ਵਿੱਚ ਸੁਰੱਖਿਤ ਰੂਪ ਵਿੱਚ ਵਰਚੁਅਲ ਵਿਗਿਆਨ ਪ੍ਰਯੋਗ ਕਰੋ"
+      },
+      "type": "game",
+      "duration": 35,
+      "offline": true,
+      "order": 6,
+      "downloadSize": "60MB",
+      "gameType": "science-simulator"
+    }
+  ],
+  "downloadableContent": [
+    {
+      "id": "math-videos",
+      "title": {
+        "english": "Mathematics Video Collection",
+        "hindi": "गणित वीडियो संग्रह",
+        "punjabi": "ਗਣਿਤ ਵੀਡੀਓ ਸੰਗ੍ਰਹਿ"
+      },
+      "description": {
+        "english": "Complete collection of math tutorial videos for offline viewing",
+        "hindi": "ऑफ़लाइन देखने के लिए गणित ट्यूटोरियल वीडियो का पूरा संग्रह",
+        "punjabi": "ਆਫਲਾਈਨ ਦੇਖਣ ਲਈ ਗਣਿਤ ਟਿਊਟੋਰਿਅਲ ਵੀਡੀਓਜ਼ ਦਾ ਪੂਰਾ ਸੰਗ੍ਰਹਿ"
+      },
+      "size": "250MB",
+      "type": "video-collection",
+      "courseId": "1",
+      "downloaded": false
+    },
+    {
+      "id": "science-experiments",
+      "title": {
+        "english": "Interactive Science Experiments",
+        "hindi": "इंटरैक्टिव विज्ञान प्रयोग",
+        "punjabi": "ਇੰਟਰਐਕਟਿਵ ਵਿਗਿਆਨ ਪ੍ਰਯੋਗ"
+      },
+      "description": {
+        "english": "Virtual lab experiments that work completely offline",
+        "hindi": "वर्चुअल लैब प्रयोग जो पूरी तरह से ऑफ़लाइन काम करते हैं",
+        "punjabi": "ਵਰਚੁਅਲ ਲੈਬ ਪ੍ਰਯੋਗ ਜੋ ਪੂਰੀ ਤਰ੍ਹਾਂ ਆਫਲਾਈਨ ਕੰਮ ਕਰਦੇ ਹਨ"
+      },
+      "size": "180MB",
+      "type": "interactive-content",
+      "courseId": "2",
+      "downloaded": false
+    },
+    {
+      "id": "language-games",
+      "title": {
+        "english": "Regional Language Games Pack",
+        "hindi": "क्षेत्रीय भाषा खेल पैक",
+        "punjabi": "ਖੇਤਰੀ ਭਾਸ਼ਾ ਖੇਡ ਪੈਕ"
+      },
+      "description": {
+        "english": "Fun educational games in Punjabi and Hindi languages",
+        "hindi": "पंजाबी और हिंदी भाषाओं में मजेदार शैक्षिक खेल",
+        "punjabi": "ਪੰਜਾਬੀ ਅਤੇ ਹਿੰਦੀ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਮਜ਼ੇਦਾਰ ਸਿੱਖਿਆ ਖੇਡਾਂ"
+      },
+      "size": "300MB",
+      "type": "game-collection",
+      "courseId": "5",
+      "downloaded": true
+    },
+    {
+      "id": "digital-literacy-tools",
+      "title": {
+        "english": "Digital Literacy Interactive Tools",
+        "hindi": "डिजिटल साक्षरता इंटरैक्टिव उपकरण",
+        "punjabi": "ਡਿਜੀਟਲ ਸਾਖਰਤਾ ਇੰਟਰਐਕਟਿਵ ਟੂਲ"
+      },
+      "description": {
+        "english": "Hands-on computer skills training modules",
+        "hindi": "व्यावहारिक कंप्यूटर कौशल प्रशिक्षण मॉड्यूल",
+        "punjabi": "ਹੱਥੀਂ ਕੰਪਿਊਟਰ ਹੁਨਰ ਸਿਖਲਾਈ ਮਾਡਿਊਲ"
+      },
+      "size": "120MB",
+      "type": "training-modules",
+      "courseId": "3",
+      "downloaded": false
+    },
+    {
+      "id": "english-pronunciation",
+      "title": {
+        "english": "English Pronunciation Guide",
+        "hindi": "अंग्रेजी उच्चारण गाइड",
+        "punjabi": "ਅੰਗ੍ਰੇਜ਼ੀ ਉਚਾਰਨ ਗਾਈਡ"
+      },
+      "description": {
+        "english": "Audio guides for proper English pronunciation with regional context",
+        "hindi": "क्षेत्रीय संदर्भ के साथ उचित अंग्रेजी उच्चारण के लिए ऑडियो गाइड",
+        "punjabi": "ਖੇਤਰੀ ਸੰਦਰਭ ਨਾਲ ਸਹੀ ਅੰਗ੍ਰੇਜ਼ੀ ਉਚਾਰਨ ਲਈ ਆਡੀਓ ਗਾਈਡ"
+      },
+      "size": "200MB",
+      "type": "audio-guide",
+      "courseId": "4",
+      "downloaded": false
+    }
+  ],
+  "games": [
+    {
+      "id": "word-match-punjabi",
+      "title": {
+        "english": "Punjabi Word Matching",
+        "hindi": "पंजाबी शब्द मिलान",
+        "punjabi": "ਪੰਜਾਬੀ ਸ਼ਬਦ ਮੇਲ"
+      },
+      "description": {
+        "english": "Match Punjabi words with their meanings",
+        "hindi": "पंजाबी शब्दों को उनके अर्थों से मिलाएं",
+        "punjabi": "ਪੰਜਾਬੀ ਸ਼ਬਦਾਂ ਨੂੰ ਉਹਨਾਂ ਦੇ ਅਰਥਾਂ ਨਾਲ ਮਿਲਾਓ"
+      },
+      "type": "word-matching",
+      "difficulty": "easy",
+      "language": "punjabi",
+      "minAge": 8,
+      "maxAge": 15,
+      "estimatedTime": 15
+    },
+    {
+      "id": "number-hindi",
+      "title": {
+        "english": "Hindi Numbers Game",
+        "hindi": "हिंदी संख्या खेल",
+        "punjabi": "ਹਿੰਦੀ ਨੰਬਰ ਖੇਡ"
+      },
+      "description": {
+        "english": "Learn Hindi numbers through interactive games",
+        "hindi": "इंटरैक्टिव गेम के माध्यम से हिंदी संख्याएं सीखें",
+        "punjabi": "ਇੰਟਰਐਕਟਿਵ ਗੇਮਾਂ ਰਾਹੀਂ ਹਿੰਦੀ ਨੰਬਰ ਸਿੱਖੋ"
+      },
+      "type": "number-learning",
+      "difficulty": "easy",
+      "language": "hindi",
+      "minAge": 6,
+      "maxAge": 12,
+      "estimatedTime": 20
+    },
+    {
+      "id": "alphabet-punjabi",
+      "title": {
+        "english": "Punjabi Alphabet Adventure",
+        "hindi": "पंजाबी वर्णमाला साहसिक",
+        "punjabi": "ਪੰਜਾਬੀ ਵਰਣਮਾਲਾ ਸਾਹਸ"
+      },
+      "description": {
+        "english": "Interactive adventure to learn Punjabi alphabet",
+        "hindi": "पंजाबी वर्णमाला सीखने के लिए इंटरैक्टिव साहसिक",
+        "punjabi": "ਪੰਜਾਬੀ ਵਰਣਮਾਲਾ ਸਿੱਖਣ ਲਈ ਇੰਟਰਐਕਟਿਵ ਸਾਹਸ"
+      },
+      "type": "alphabet-adventure",
+      "difficulty": "easy",
+      "language": "punjabi",
+      "minAge": 5,
+      "maxAge": 10,
+      "estimatedTime": 25
+    },
+    {
+      "id": "math-challenge",
+      "title": {
+        "english": "Math Challenge Arena",
+        "hindi": "गणित चुनौती एरिना",
+        "punjabi": "ਗਣਿਤ ਚੁਣੌਤੀ ਅਰੀਨਾ"
+      },
+      "description": {
+        "english": "Competitive math challenges in multiple languages",
+        "hindi": "कई भाषाओं में प्रतिस्पर्धी गणित चुनौतियां",
+        "punjabi": "ਕਈ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਮੁਕਾਬਲੇਬਾਜ਼ ਗਣਿਤ ਚੁਣੌਤੀਆਂ"
+      },
+      "type": "quiz-challenge",
+      "difficulty": "medium",
+      "language": "multilingual",
+      "minAge": 10,
+      "maxAge": 16,
+      "estimatedTime": 18
+    },
+    {
+      "id": "cultural-heritage",
+      "title": {
+        "english": "Punjab Cultural Heritage",
+        "hindi": "पंजाब सांस्कृतिक विरासत",
+        "punjabi": "ਪੰਜਾਬ ਸੱਭਿਆਚਾਰਕ ਵਿਰਾਸਤ"
+      },
+      "description": {
+        "english": "Explore Punjab's rich cultural heritage",
+        "hindi": "पंजाब की समृद्ध सांस्कृतिक विरासत का अन्वेषण करें",
+        "punjabi": "ਪੰਜਾਬ ਦੀ ਅਮੀਰ ਸੱਭਿਆਚਾਰਕ ਵਿਰਾਸਤ ਦੀ ਖੋਜ ਕਰੋ"
+      },
+      "type": "cultural-heritage",
+      "difficulty": "medium",
+      "language": "multilingual",
+      "minAge": 8,
+      "maxAge": 18,
+      "estimatedTime": 30
+    },
+    {
+      "id": "science-lab",
+      "title": {
+        "english": "Virtual Science Lab",
+        "hindi": "वर्चुअल विज्ञान प्रयोगशाला",
+        "punjabi": "ਵਰਚੁਅਲ ਵਿਗਿਆਨ ਪ੍ਰਯੋਗਸ਼ਾਲਾ"
+      },
+      "description": {
+        "english": "Conduct safe virtual science experiments",
+        "hindi": "सुरक्षित वर्चुअल विज्ञान प्रयोग करें",
+        "punjabi": "ਸੁਰੱਖਿਤ ਵਰਚੁਅਲ ਵਿਗਿਆਨ ਪ੍ਰਯੋਗ ਕਰੋ"
+      },
+      "type": "science-simulator",
+      "difficulty": "medium",
+      "language": "multilingual",
+      "minAge": 10,
+      "maxAge": 16,
+      "estimatedTime": 35
+    }
+  ],
+  "progress": [
+    {
+      "id": "1",
+      "userId": "3",
+      "lessonId": "1",
+      "completed": true,
+      "score": 92,
+      "timeSpent": 18,
+      "completedAt": "2024-03-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "userId": "3",
+      "lessonId": "2",
+      "completed": false,
+      "score": 0,
+      "timeSpent": 12,
+      "lastAccessed": "2024-03-16T14:20:00Z"
+    },
+    {
+      "id": "3",
+      "userId": "4",
+      "lessonId": "1",
+      "completed": true,
+      "score": 78,
+      "timeSpent": 22,
+      "completedAt": "2024-03-15T16:45:00Z"
+    },
+    {
+      "id": "4",
+      "userId": "3",
+      "lessonId": "23",
+      "completed": true,
+      "score": 95,
+      "timeSpent": 15,
+      "completedAt": "2024-03-17T09:15:00Z"
+    },
+    {
+      "id": "5",
+      "userId": "4",
+      "lessonId": "24",
+      "completed": true,
+      "score": 88,
+      "timeSpent": 20,
+      "completedAt": "2024-03-17T11:30:00Z"
+    },
+    {
+      "id": "6",
+      "userId": "5",
+      "lessonId": "25",
+      "completed": true,
+      "score": 91,
+      "timeSpent": 25,
+      "completedAt": "2024-03-17T14:45:00Z"
+    }
+  ],
+  "analytics": {
+    "totalUsers": 1847,
+    "activeUsers": 1247,
+    "totalCourses": 35,
+    "totalLessons": 256,
+    "totalGames": 24,
+    "completionRate": 89,
+    "averageScore": 87.5,
+    "languageDistribution": {
+      "punjabi": 68,
+      "hindi": 22,
+      "english": 10
+    },
+    "deviceStats": {
+      "mobile": 82,
+      "tablet": 13,
+      "desktop": 5
+    },
+    "connectionStats": {
+      "offline": 52,
+      "online": 48
+    },
+    "gameEngagement": {
+      "averagePlayTime": 22,
+      "mostPopularGame": "word-match-punjabi",
+      "gamesCompleted": 1456
+    }
+  },
+  "schools": [
+    {
+      "id": "1",
+      "name": "Government High School Nabha",
+      "students": 387,
+      "teachers": 22,
+      "completionRate": 96,
+      "location": "Nabha, Punjab",
+      "gamesPlayed": 1250,
+      "averageScore": 89
+    },
+    {
+      "id": "2",
+      "name": "Primary School Bhadson",
+      "students": 206,
+      "teachers": 15,
+      "completionRate": 91,
+      "location": "Bhadson, Punjab",
+      "gamesPlayed": 890,
+      "averageScore": 85
+    },
+    {
+      "id": "3",
+      "name": "Rural School Dhanaula",
+      "students": 128,
+      "teachers": 11,
+      "completionRate": 87,
+      "location": "Dhanaula, Punjab",
+      "gamesPlayed": 645,
+      "averageScore": 82
+    },
+    {
+      "id": "4",
+      "name": "Government Middle School Sanour",
+      "students": 165,
+      "teachers": 13,
+      "completionRate": 93,
+      "location": "Sanour, Punjab",
+      "gamesPlayed": 720,
+      "averageScore": 88
+    }
+  ]
+}
